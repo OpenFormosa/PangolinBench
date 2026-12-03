@@ -124,6 +124,8 @@ Evaluation corpora referenced through manifests are not covered and keep their o
 
 Compute and research support come from Taipei-1, NTU Speech Lab, and NTU SPML Lab. Thanks to everyone who opened an issue, sent a pull request, or joined the discussion.
 
+The full list of people and institutions we thank is on the [OpenFormosa website](https://openformosa.com/community/#thanks).
+
 ## Citation
 
 ```bibtex
